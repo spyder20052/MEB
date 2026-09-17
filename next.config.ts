@@ -29,6 +29,12 @@ const nextConfig: NextConfig = {
     // la bibliotheque dans le bundle. Next ne garde alors que ce qui est
     // reellement utilise.
     optimizePackageImports: ["@phosphor-icons/react", "framer-motion"],
+    // Next 16 fait transiter le corps de toute requête matchée par le proxy
+    // (src/proxy.ts, dont /api/upload) par un buffer limité à 10 Mo par
+    // défaut — au-delà, le corps est tronqué silencieusement et l'upload
+    // échoue ("Aucun fichier reçu.") avant même d'atteindre la route.
+    // Alignée sur la limite Nginx (150 Mo, plusieurs photos par requête).
+    proxyClientMaxBodySize: "150mb",
   },
   images: {
     // Next 16 refuse d'optimiser une image dont l'hôte résout vers une IP privée
