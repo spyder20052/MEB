@@ -6,9 +6,9 @@ import { getAuthenticatedAdmin } from "@/lib/supabase/server";
 // Le contrat d'entrée/sortie est identique à l'ancienne version disque
 // (BACKEND.md §5) : le frontend n'a rien à changer.
 
-// Formats acceptés et poids maximum par photo (5 Mo).
+// Formats acceptés et poids maximum par photo (20 Mo).
 const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp", "image/avif"];
-const MAX_SIZE = 5 * 1024 * 1024;
+const MAX_SIZE = 20 * 1024 * 1024;
 const BUCKET = "event-photos";
 
 // Nettoie le nom d'origine pour éviter tout chemin traversant ou caractère exotique.
@@ -60,7 +60,7 @@ export async function POST(req: NextRequest) {
         continue;
       }
       if (file.size > MAX_SIZE) {
-        errors.push(`${file.name} : fichier trop lourd (5 Mo maximum).`);
+        errors.push(`${file.name} : fichier trop lourd (20 Mo maximum).`);
         continue;
       }
 

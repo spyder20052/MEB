@@ -1080,7 +1080,7 @@ export default function DashboardPage() {
                                   Choisir la photo
                                 </span>
                                 <span className="font-body text-[10px] text-[#060D03]/50 text-center">
-                                  ou glisse-dépose ton image ici — JPG, PNG ou WebP, 5 Mo max
+                                  ou glisse-dépose ton image ici — JPG, PNG ou WebP, 20 Mo max
                                 </span>
                               </>
                             )}
@@ -1615,7 +1615,7 @@ export default function DashboardPage() {
                                       Choisir des photos
                                     </span>
                                     <span className="font-body text-[10px] text-[#060D03]/50 text-center">
-                                      ou glisse-dépose tes images ici — JPG, PNG ou WebP, 5 Mo max
+                                      ou glisse-dépose tes images ici — JPG, PNG ou WebP, 20 Mo max
                                     </span>
                                   </>
                                 )}
@@ -1764,7 +1764,7 @@ export default function DashboardPage() {
                               Choisir l&apos;image
                             </span>
                             <span className="font-body text-[10px] text-[#060D03]/50 text-center">
-                              ou glisse-dépose ton image ici — JPG, PNG ou WebP, 5 Mo max
+                              ou glisse-dépose ton image ici — JPG, PNG ou WebP, 20 Mo max
                             </span>
                           </>
                         )}
