@@ -11,7 +11,7 @@ const sections = [
   {
     title: "Éditeur du site",
     content: [
-      "Le site entrepreneurbenin.pro est édité par la Maison de l'Entrepreneur du Bénin (MEB), hub entrepreneurial basé à Akpakpa, Cotonou, Bénin.",
+      "Le site maisondelentrepreneur.org est édité par la Maison de l'Entrepreneur du Bénin (MEB), hub entrepreneurial basé à Akpakpa, Cotonou, Bénin.",
       "Contact : contact@entrepreneurbenin.pro · +229 01 60 00 70 07",
     ],
   },
