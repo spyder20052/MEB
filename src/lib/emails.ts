@@ -107,7 +107,7 @@ function layout(options: {
         <!-- Note sous la carte -->
         <tr><td align="center" style="padding:22px 24px 0;">
           <p style="font-family:${FONT_BODY};font-size:11px;color:#9AA69C;line-height:1.7;margin:0;">
-            ${footerNote ?? `Cet e-mail a &eacute;t&eacute; envoy&eacute; automatiquement par le site de la MEB &mdash; <a href="${SITE_URL}" style="color:#748076;">entrepreneurbenin.pro</a>`}
+            ${footerNote ?? `Cet e-mail a &eacute;t&eacute; envoy&eacute; automatiquement par le site de la MEB &mdash; <a href="${SITE_URL}" style="color:#748076;">maisondelentrepreneur.org</a>`}
           </p>
         </td></tr>
 
